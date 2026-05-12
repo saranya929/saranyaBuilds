@@ -10,16 +10,20 @@ ________________________________________________________________________________
 
 ## Tools & Tech
 
-. Python, Java
-.  MySQL, DBMS, JDBC
-. HTML, CSS
-. Data Structures & Algorithms
+- Python, Java
+- MySQL, DBMS, JDBC
+- HTML, CSS
+- Data Structures & Algorithms
 
 ______________________________________________________________________________________________________________________________________
 
 ## A Bit About Me
 
-. 🐶 I have three dogs
-. ☕ I like coffee
-. 💻 I enjoy building useful things
-. 📚 Always learning and improving my skills
+- 🐶 I have three dogs
+- ☕ I like coffee
+- 💻 I enjoy building useful things
+- 📚 Always learning and improving my skills
+
+
+
+
